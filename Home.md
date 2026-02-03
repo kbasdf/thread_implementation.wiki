@@ -1,4 +1,4 @@
-Welcome to the  # thread_implementation wiki!
+Welcome to the  ###  thread_implementation wiki!
 
 this project uses very basic x86 instructions, so that reader is able to understand, how implementation is created. Best attempts have been / are being made to create implementation of threading as mentioned in c documentation (pthread.h) !
 
